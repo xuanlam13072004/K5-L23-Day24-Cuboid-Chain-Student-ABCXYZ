@@ -1,0 +1,27 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f35,5167,Truck,A,B,2,E2,chinh,co,T,"đáy chìm 0,69 m so mặt đường; K1 sửa còn 0,19 m"
+1,L1,s01f35,5167,Truck,A,B,2,E3,chinh,co,T,"h 2,50 -> 1,98 m, lệch 21%"
+1,L1,s01f35,5167,Truck,A,B,2,E8,nhe,co,T,occluded 1 -> 0; hộp dày 1953 điểm
+1,L1,s02f00,5168,Cyclist,A,B,2,E3,chinh,co,T,"l 1,00 m ngoài dải Cyclist; K1 nới lên 1,50 m"
+1,L1,s02f00,5175,Car,A,B,2,E8,nhe,co,T,occluded 1 -> 0
+1,L1,s02f37,5187,Pedestrian,A,B,2,E2,chinh,co,T,"đáy nổi 0,32 m; K1 còn 0,27 m"
+1,L1,s03f21,5189,Car,A,B,2,E2,chinh,co,T,"đáy nổi 0,40 m; K1 còn 0,24 m"
+1,L1,s03f21,5191,Car,A,B,2,E1,nang,co,T,yaw đảo 179 độ; K2 cần đối chiếu camera
+1,L1,s03f21,5197,Car,A,B,2,E2,chinh,co,T,"đáy nổi 0,33 m; K1 còn 0,20 m"
+1,L1,s04f28,5219,Bus,A,B,2,E2,chinh,co,T,"đáy nổi 0,45 m; K1 còn 0,09 m"
+1,L1,s04f28,5224,Car,A,B,2,E2,chinh,co,T,"đáy nổi 0,31 m, h +0,22 m; K1 còn 0,05 m"
+1,L1,s02f37,5177,Car,A,B,2,E6,chinh,co,T,"xóa: 22 điểm, đáy nổi 0,36 m, không có vật tương ứng"
+1,L1,s03f21,5200,Car,A,B,2,E2,chinh,co,T,"xóa: đáy chìm 0,31 m so mặt đường"
+1,L1,s03f21,5202,Car,A,B,2,E2,chinh,co,T,"xóa: đáy nổi 2,12 m, điểm thuộc vật khác"
+1,L1,s03f21,5208,Car,A,B,2,E6,chinh,co,T,"xóa: trùng Car 5207/4299, cách 2,8 m, IoU 0,34"
+1,L1,s03f57,5209,Cyclist,A,B,2,E6,chinh,co,T,"xóa: 35 điểm, không có điểm chạm đất"
+1,L1,s03f57,5218,Car,A,B,2,E4,chinh,co,T,"xóa Car; K1 thêm Cyclist 4336 cách 1,75 m"
+1,L1,s01f35,,Cyclist,A,B,2,E5,nang,co,T,"thiếu vật, K1 thêm 4335 ở 13,9 m"
+1,L1,s03f21,,Car,A,B,2,E5,nang,co,T,"thiếu vật, K1 thêm 4327 ở 29,8 m"
+1,L1,s03f21,,Car,A,B,2,E5,chinh,co,T,"thiếu vật, K1 thêm 4328 ở 40,3 m"
+1,L1,s03f21,,Pedestrian,A,B,2,E5,nang,co,T,"thiếu vật, K1 thêm 4329 ở 9,8 m"
+1,L1,s03f21,,Pedestrian,A,B,2,E5,chinh,co,T,"thiếu vật, K1 thêm 4331 ở 35,8 m"
+1,L1,s03f21,,Pedestrian,A,B,2,E5,chinh,co,T,"thiếu vật, K1 thêm 4332 ở 36,8 m"
+1,L1,s03f21,,Cyclist,A,B,2,E5,chinh,co,T,"thiếu vật, K1 thêm 4333 ở 33,5 m"
+1,L1,s03f21,,Pedestrian,A,B,2,E5,chinh,co,T,"thiếu vật, K1 thêm 4334 ở 34,2 m"
+1,L1,s03f57,,Car,A,B,2,E5,nang,co,T,"thiếu vật, K1 thêm 4337 ở 18,5 m"
