@@ -1,7 +1,7 @@
 # TEAM · Day 24
 
 - Mã nhóm: Điền theo Coach.
-- Lớp: Điền theo Coach.
+- Lớp: L2B
 - Bí danh A, B, C, D. Cả nhóm thống nhất người tương ứng trước khi tạo lịch chính thức.
 
 ## Lịch chuyền hai vòng
@@ -13,7 +13,7 @@
 | L3 | C | D | A | A | D | B |
 | L4 | D | A | B | B | A | C |
 
-Mỗi phần việc có 6 frame theo thứ tự Coach giao. Người kiểm sang máy tác giả ở lượt của mình. Tại QC5, người kiểm của mỗi phần việc là thành viên chưa gán hay kiểm phần việc đó trong hai vòng.
+Mỗi phần việc có 6 frame trong [lịch vòng 1](schedule.csv) và dùng lại các frame đó trong [lịch vòng 2](schedule_r2.csv). Nguồn danh sách và SHA256 được ghi trong [session.md](session.md). Người kiểm sang máy tác giả ở lượt của mình. Tại QC5, người kiểm của mỗi phần việc là thành viên chưa gán hay kiểm phần việc đó trong hai vòng.
 
 | Người | Vòng 1 theo thứ tự T → K1 → K2 | Vòng 2 theo thứ tự T → K1 → K2 |
 | --- | --- | --- |
