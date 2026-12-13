@@ -4,12 +4,12 @@
 - Lớp: L2B
 - Bí danh A, B, C, D. Cả nhóm thống nhất người tương ứng trước khi tạo lịch chính thức.
 
-| Bí danh | Tên người |
-| --- | --- |
-| A | Nguyễn Xuân Lam |
-| B | Nguyễn Bình Anh |
-| C | Lê Quang Vinh |
-| D | Nguyễn Tuấn Minh |
+| Bí danh | Tên người | MSSV |
+| --- | --- | --- |
+| A | Nguyễn Xuân Lam | 2A202604051 |
+| B | Nguyễn Bình Anh | 2A202604063 |
+| C | Lê Quang Vinh | 2A202604059 |
+| D | Nguyễn Tuấn Minh | 2A202603349 |
 
 ## Lịch chuyền hai vòng
 

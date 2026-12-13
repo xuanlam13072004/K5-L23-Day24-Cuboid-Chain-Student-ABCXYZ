@@ -7,12 +7,12 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 Nhóm có bốn người, dùng bí danh A, B, C, D. Cả nhóm thống nhất người tương ứng trước khi tạo lịch chính thức. Lịch dưới đây khớp với [session.md](ket-qua/session.md), [schedule.csv](ket-qua/schedule.csv) và [schedule_r2.csv](ket-qua/schedule_r2.csv).
 
-| Bí danh | Tên người        |
-| ------- | ---------------- |
-| A       | Nguyễn Xuân Lam  |
-| B       | Nguyễn Bình Anh  |
-| C       | Lê Quang Vinh    |
-| D       | Nguyễn Tuấn Minh |
+| Bí danh | Tên người | MSSV |
+| --- | --- | --- |
+| A | Nguyễn Xuân Lam | 2A202604051 |
+| B | Nguyễn Bình Anh | 2A202604063 |
+| C | Lê Quang Vinh | 2A202604059 |
+| D | Nguyễn Tuấn Minh | 2A202603349 |
 
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | Tên người (T, K1, K2 r1, K2 r2) |
 | --- | --- | --- | --- | --- | --- | --- |
