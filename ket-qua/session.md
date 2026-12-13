@@ -44,15 +44,23 @@ Vòng 2 giữ nguyên tác giả và frame, đổi chỗ K1 và K2. Các mã fra
 | L4 · Vòng 1 | K2 (B kiểm chốt sau A và K1) | s04f15 s04f16 s04f17 s04f18 s04f19 s04f20 | `r1_L4_K1.csv` | `r1_L4_K2.csv` | **#65 — xong** |
 | L2 · Vòng 2 | T (B là tác giả, giữ nguyên frame) | s02f15 s02f16 s02f17 s02f18 s02f19 s02f20 | `r1_L2_K2.csv` | `r2_L2_T.csv` | chưa có (cần tạo) |
 
-Trạng thái dữ liệu (kiểm ngày 11/12):
+Trạng thái dữ liệu (cập nhật ngày 13/12, sau khi pull `1065c86`):
 
 | Hạng mục | Trạng thái |
 | --- | --- |
-| `r1_L4_K1.csv` | **đã có** ở máy (68 hộp), chưa từng có trên `origin/main` |
-| `r1_L2_K2.csv` | **thiếu** — máy và `origin/main` đều chưa có; hiện có `r1_L2_T.csv` và `r1_L2_K1.csv` (104 hộp, giống nhau) |
+| `r1_L4_K1.csv` (68 hộp) | **đã có** trên `origin/main` (commit `28b5e97`) |
+| `r1_L4_K2.csv` (119 hộp) | **đã có** trên `origin/main` (commit `28b5e97`) |
+| `r1_L3_K2.csv` (135 hộp) | **đã có** trên `origin/main` (commit `1065c86`) |
+| `audit_log_r1.csv` | **đã có 97 dòng**: L1 lượt 2 (B, 26 dòng), L3 lượt 3 (A, 8 dòng), L4 lượt 2 (A, 6 dòng), L4 lượt 3 (B, 57 dòng). Chưa có dòng nào của L2. |
+| `r1_L1_K2.csv` | **thiếu** — người kiểm K2 vòng 1 của L1 là **C** |
+| `r1_L2_K2.csv` | **thiếu** — người kiểm K2 vòng 1 của L2 là **D**; hiện có `r1_L2_T.csv` và `r1_L2_K1.csv` (104 hộp, trùng byte nhau) |
+| `r1_L3_K1.csv` | có tệp nhưng **trùng byte** với `r1_L3_T.csv`, chưa chứng minh được lượt K1 thật của L3 |
+| `r1_L4.csv` | đã xóa ngày 13/12 vì là bản trùng byte của `r1_L4_T.csv` và ngoài danh sách 28 tệp của `labkit` |
 | `guideline_v1.md`, `checks.py` | đã có trong repo sau khi pull |
 
+> Hai tệp duy nhất còn thiếu để khép Vòng 1 là `r1_L1_K2.csv` (C) và `r1_L2_K2.csv` (D).
 > Vòng 2 của L2 theo `schedule_r2.csv`: T = B, K1 = D, K2 = C. Vòng 1 của L4: T = D, K1 = A, K2 = B.
+> Ba lượt vòng 2 của B là L2·T, L4·K1 và L1·K2, lần lượt chờ `r1_L2_K2.csv` (D), `r2_L4_T.csv` (D) và `r2_L1_K1.csv` (C).
 
 ### L4 · K2 (Task #65)
 
