@@ -67,3 +67,10 @@ Trạng thái dữ liệu (kiểm ngày 11/12):
 | Nhật ký | `audit_log_r1.csv` — 57 dòng mới (E5 ×51, E3 ×6), `luot=3`, `nguon_loi=K1` |
 | `checks.py` | `{"cuboid": 119, "co": 1}` — còn 1 cờ E3 · `R_SIZE` ở `s04f18 / 4412` (w = 1,423 m, dưới ngưỡng Car 1,445 m) |
 | Trạng thái | **hoàn thành** lượt L4 · K2 (1 cờ E3 nhẹ còn lại, cần soi camera) |
+
+### L3 · Sàng lọc trước lượt K2
+
+- Nguồn kiểm là `snapshots/r1_L3_K1.csv` tại commit `28b5e97`, gồm 135 hộp trong phạm vi 50 m trên sáu frame `s03f15`–`s03f20`.
+- Chạy `checks.py` trên LiDAR VF và gom các luật trùng cùng mã lỗi. Có **34 hộp cần đối chiếu trong CVAT**, gồm 30 cặp hộp–mã E2 và 6 cặp hộp–mã E3. Trong số đó, hai hộp có cả hai mã.
+- Ca ưu tiên ở `s03f20`, hộp Cyclist `3919`. Đáy hộp cao hơn mặt nền ước lượng **0,695 m**, chiều dài **1,211 m** so với ngưỡng dưới **1,360 m** của script. Cần kiểm góc Side, Top và ảnh camera để xác nhận.
+- Trạng thái bàn giao **chờ xác nhận K1**. Bản hiện có trùng nội dung với `r1_L3_T.csv`. Sau khi xác nhận bản D đã kiểm, A đối chiếu trên CVAT, ghi lỗi đã xác minh vào audit và xuất `snapshots/r1_L3_K2.csv`.
