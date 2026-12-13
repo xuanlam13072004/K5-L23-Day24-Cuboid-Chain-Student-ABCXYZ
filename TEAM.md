@@ -7,13 +7,20 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 Nhóm có bốn người, dùng bí danh A, B, C, D. Cả nhóm thống nhất người tương ứng trước khi tạo lịch chính thức. Lịch dưới đây khớp với [session.md](ket-qua/session.md), [schedule.csv](ket-qua/schedule.csv) và [schedule_r2.csv](ket-qua/schedule_r2.csv).
 
-| Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
-| --- | --- | --- | --- | --- | --- |
-| L1 | A | B | C | C | B |
-| L2 | B | C | D | D | C |
-| L3 | C | D | A | A | D |
-| L4 | D | A | B | B | A |
-| L5 nếu có | — | — | — | — | — |
+| Bí danh | Tên người        |
+| ------- | ---------------- |
+| A       | Nguyễn Xuân Lam  |
+| B       | Nguyễn Bình Anh  |
+| C       | Lê Quang Vinh    |
+| D       | Nguyễn Tuấn Minh |
+
+| Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | Tên người (T, K1, K2 r1, K2 r2) |
+| --- | --- | --- | --- | --- | --- | --- |
+| L1 | A | B | C | C | B | Nguyễn Xuân Lam, Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Bình Anh |
+| L2 | B | C | D | D | C | Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Tuấn Minh, Lê Quang Vinh |
+| L3 | C | D | A | A | D | Lê Quang Vinh, Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Tuấn Minh |
+| L4 | D | A | B | B | A | Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Bình Anh, Nguyễn Xuân Lam |
+| L5 nếu có | — | — | — | — | — | |
 
 Vòng 2 giữ nguyên tác giả và frame, chỉ đổi chỗ K1 và K2.
 
