@@ -1,6 +1,6 @@
 # TEAM · Day 24
 
-- Mã nhóm: Điền theo Coach.
+- Mã nhóm: `ABCXYZ`.
 - Lớp: L2B
 - Bí danh A, B, C, D. Cả nhóm thống nhất người tương ứng trước khi tạo lịch chính thức.
 
