@@ -68,9 +68,11 @@ Trạng thái dữ liệu (kiểm ngày 11/12):
 | `checks.py` | `{"cuboid": 119, "co": 1}` — còn 1 cờ E3 · `R_SIZE` ở `s04f18 / 4412` (w = 1,423 m, dưới ngưỡng Car 1,445 m) |
 | Trạng thái | **hoàn thành** lượt L4 · K2 (1 cờ E3 nhẹ còn lại, cần soi camera) |
 
-### L3 · Sàng lọc trước lượt K2
+### L3 · Kiểm K2 từ snapshot
 
 - Nguồn kiểm là `snapshots/r1_L3_K1.csv` tại commit `28b5e97`, gồm 135 hộp trong phạm vi 50 m trên sáu frame `s03f15`–`s03f20`.
 - Chạy `checks.py` trên LiDAR VF và gom các luật trùng cùng mã lỗi. Có **34 hộp cần đối chiếu trong CVAT**, gồm 30 cặp hộp–mã E2 và 6 cặp hộp–mã E3. Trong số đó, hai hộp có cả hai mã.
 - Ca ưu tiên ở `s03f20`, hộp Cyclist `3919`. Đáy hộp cao hơn mặt nền ước lượng **0,695 m**, chiều dài **1,211 m** so với ngưỡng dưới **1,360 m** của script. Cần kiểm góc Side, Top và ảnh camera để xác nhận.
-- Trạng thái bàn giao **chờ xác nhận K1**. Bản hiện có trùng nội dung với `r1_L3_T.csv`. Sau khi xác nhận bản D đã kiểm, A đối chiếu trên CVAT, ghi lỗi đã xác minh vào audit và xuất `snapshots/r1_L3_K2.csv`.
+- A xác nhận D đã đồng ý chuyển lượt và chọn `r1_L3_K1.csv` trong repo làm bản bàn giao. Bản này trùng nội dung với `r1_L3_T.csv`.
+- Kiểm ngoại tuyến có AI hỗ trợ trên sáu frame, dùng LiDAR, hình chiếu cuboid lên ảnh camera và các góc Side/Front. Sửa **8 lỗi trên 6 hộp**. Đổi 4 hộp `Car` thành `Truck` sau khi xác nhận thùng hàng hở và căn lại đáy 4 hộp theo dải điểm nền, giữ đỉnh hộp.
+- [Snapshot K2 của L3](snapshots/r1_L3_K2.csv) có đúng 135 hộp trên sáu frame với ID gốc. [Audit vòng 1](audit_log_r1.csv) có tám dòng L3, lượt 3. Chạy lại `checks.py` cho kết quả **32 cờ**, so với **37 cờ** trên bản nguồn. Các cờ còn lại cần xác minh thêm. Nhóm cần đồng bộ bản rà ngoại tuyến với task CVAT trên máy C trước khi dùng trong phiên kiểm trực tiếp.

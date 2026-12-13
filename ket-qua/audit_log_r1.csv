@@ -88,3 +88,11 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s04f18,4368,Car,D,B,3,E3,chinh,co,K1,sửa kích thước (K1 29): dl=-1.00 dw=+0.00 dh=+0.00
 1,L4,s04f18,4376,Car,D,B,3,E3,chinh,co,K1,sửa kích thước (K1 37): dl=+0.46 dw=+0.00 dh=-0.05
 1,L4,s04f20,4404,Car,D,B,3,E3,chinh,co,K1,sửa kích thước (K1 63): dl=-0.09 dw=+0.00 dh=+0.43
+1,L3,s03f15,3754,Car,C,A,3,E4,chinh,co,PL,cam01 thấy rõ cabin tách thùng sàn hở có bửng sau. Đổi Car thành Truck.
+1,L3,s03f16,3777,Car,C,A,3,E4,chinh,co,PL,cam06 thấy thùng hàng hở và bửng bên tách cabin. Đổi Car thành Truck.
+1,L3,s03f16,3777,Car,C,A,3,E2,chinh,co,PL,"Side và Front có dải nền ở hai đầu từ -1,759 đến -1,716 m. Hạ đáy từ -1,397 xuống -1,738 m, giữ đỉnh."
+1,L3,s03f17,3800,Car,C,A,3,E4,chinh,co,PL,cam09 thấy đầu cabin và thành thùng hàng hở phía sau. Đổi Car thành Truck.
+1,L3,s03f17,3806,Car,C,A,3,E2,chinh,co,PL,"Side và Front có dải điểm nền từ -1,222 đến -1,193 m. Hạ đáy từ -0,748 xuống -1,208 m, giữ đỉnh."
+1,L3,s03f18,3824,Car,C,A,3,E4,chinh,co,PL,cam09 thấy cabin bạc và phần thùng phía sau. Đối chiếu cùng xe ở s03f17 có thùng hở rõ. Đổi Car thành Truck.
+1,L3,s03f18,3824,Car,C,A,3,E2,chinh,co,PL,"Có dải điểm nền dưới bánh xe ở Side và Front, hai ước lượng lân cận từ -1,586 đến -1,450 m. Hạ đáy từ -1,104 xuống -1,550 m, giữ đỉnh."
+1,L3,s03f20,3896,Car,C,A,3,E2,chinh,co,PL,"cam06 cho thấy bánh nằm dưới đáy hộp. LiDAR quanh bốn cạnh có dải nền từ -2,056 đến -1,973 m. Hạ đáy từ -1,611 xuống -2,038 m, giữ đỉnh."
