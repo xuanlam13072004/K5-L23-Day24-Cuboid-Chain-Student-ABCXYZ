@@ -44,6 +44,8 @@ Chi tiết từng hộp (tọa độ, kích thước, đáy, mặt đất, số 
 
 *(Điểm cải thiện giữ ở mức `0` theo đúng quy định của `RUBRIC.md` do thiếu bộ snapshot vòng 2 để so sánh trên cùng cơ sở.)*
 
+Số đo `scripts/script_eval.py` cho `checks.py` ở Vòng 1 (8 snapshot T/K1, `audit_log_r1.csv`): 30 mục audit đo được, 146 cờ, 18 khớp, **recall 0,600**, **precision tối thiểu 0,123**. Chi tiết theo mã lỗi nằm ở mục 3.2 của [script_report.md](script_report.md).
+
 ## 4. Mục tiêu của B khi sang Vòng 2
 
 Mục tiêu: `r2_L2_T.csv` đạt **≤ 0,80 cờ/10 hộp** (từ 2,12), tức khoảng **≤ 8 cờ** trên 104 hộp.

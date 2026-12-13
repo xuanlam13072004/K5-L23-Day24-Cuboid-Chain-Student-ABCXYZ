@@ -1,0 +1,16 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC5-L3-01,L3,s03f16,3777,Truck,2.75,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-02,L3,s03f17,3800,Truck,7.81,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-03,L3,s03f18,3824,Truck,16.99,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-04,L3,s03f15,3754,Truck,7.28,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-05,L3,s03f17,3809,Cyclist,10.19,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-06,L3,s03f19,3871,Cyclist,13.07,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-07,L3,s03f20,3901,Car,36.21,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-08,L3,s03f19,3872,Car,48.81,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-09,L3,s03f20,3888,Car,29.03,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-10,L3,s03f15,3771,Car,3.22,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-11,L3,s03f18,3843,Car,38.40,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-12,L3,s03f19,3870,Car,32.34,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-13,L3,s03f17,3814,Car,42.17,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-14,L3,s03f16,3789,Pedestrian,42.58,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham
+QC5-L3-15,L3,s03f17,3795,Car,47.23,,,,,,mau tam tren r1_L3_K2; lap lai tren r2_L3_K2 da khoa truoc khi cham

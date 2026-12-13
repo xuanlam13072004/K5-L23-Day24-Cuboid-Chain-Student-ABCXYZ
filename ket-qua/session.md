@@ -1,6 +1,6 @@
 # Phiên thực hành Day 24
 
-- Mã nhóm: `NHOM` (điền mã thật khi xác nhận).
+- Mã nhóm: `ABCXYZ`.
 - Thành viên: A phụ trách guideline, B phụ trách audit, C phụ trách script và điều phối, D phụ trách QA. Xem [TEAM.md](TEAM.md).
 - Nguồn frame: L1 dùng sáu frame đã gán nhãn trong tập B của Day 14. L2, L3 và L4 dùng các chỉ số `f15` đến `f20` từ sequence `02`, `03` và `04` tương ứng. Nhóm chọn theo danh sách cố định nên SEED chọn frame để trống.
 - SHA256 danh sách frame: `d27ca6a9a4fba605faa52fe170d22c9a5cafb30df3c8efeee767ab5302c0543b`.
@@ -59,6 +59,18 @@ Trạng thái dữ liệu (cập nhật ngày 13/12, sau khi pull `1065c86`):
 | `guideline_v1.md`, `checks.py` | đã có trong repo sau khi pull |
 
 > Hai tệp duy nhất còn thiếu để khép Vòng 1 là `r1_L1_K2.csv` (C) và `r1_L2_K2.csv` (D).
+
+### Trạng thái hồ sơ theo `labkit` (cập nhật 13/12)
+
+Chạy `python -m labkit --checkpoint round-1|qc|submit` trên bản `main` hiện tại:
+
+| Mốc | Kết quả | Còn thiếu |
+| --- | --- | --- |
+| `round-1` | chưa đạt | `snapshots/r1_L1_K2.csv` (C), `snapshots/r1_L2_K2.csv` (D) |
+| `qc` | chưa đạt | 12 snapshot `r2_L1..L4_{T,K1,K2}.csv`, `audit_log_r2.csv`, `qc5.csv`, `qc5-frames.csv` |
+| `submit` | chưa đạt | các mục của `qc` cộng `present.pdf` và các báo cáo cuối |
+
+`ket-qua/qc5.csv` và `ket-qua/qc5-frames.csv` hiện chỉ là khung đúng cột: 15 cuboid mẫu của L3 lấy trên `r1_L3_K2.csv` chưa phải bộ đã khóa, và 6 frame L3 ghi `chua_quet`. Điền kết quả sau khi khóa `r2_L3_K2.csv`.
 > Vòng 2 của L2 theo `schedule_r2.csv`: T = B, K1 = D, K2 = C. Vòng 1 của L4: T = D, K1 = A, K2 = B.
 > Ba lượt vòng 2 của B là L2·T, L4·K1 và L1·K2, lần lượt chờ `r1_L2_K2.csv` (D), `r2_L4_T.csv` (D) và `r2_L1_K1.csv` (C).
 

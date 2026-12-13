@@ -14,13 +14,13 @@ Nhóm có bốn người, dùng bí danh A, B, C, D. Cả nhóm thống nhất n
 | C | Lê Quang Vinh | 2A202604059 |
 | D | Nguyễn Tuấn Minh | 2A202603349 |
 
-| Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | Tên người (T, K1, K2 r1, K2 r2) |
-| --- | --- | --- | --- | --- | --- | --- |
-| L1 | A | B | C | C | B | Nguyễn Xuân Lam, Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Bình Anh |
-| L2 | B | C | D | D | C | Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Tuấn Minh, Lê Quang Vinh |
-| L3 | C | D | A | A | D | Lê Quang Vinh, Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Tuấn Minh |
-| L4 | D | A | B | B | A | Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Bình Anh, Nguyễn Xuân Lam |
-| L5 nếu có | — | — | — | — | — | |
+| Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | Người kiểm QC5 | Tên người (T, K1, K2 r1, K2 r2) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| L1 | A | B | C | C | B | D | Nguyễn Xuân Lam, Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Bình Anh |
+| L2 | B | C | D | D | C | A | Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Tuấn Minh, Lê Quang Vinh |
+| L3 | C | D | A | A | D | B | Lê Quang Vinh, Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Tuấn Minh |
+| L4 | D | A | B | B | A | C | Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Bình Anh, Nguyễn Xuân Lam |
+| L5 nếu có | — | — | — | — | — | — | |
 
 Vòng 2 giữ nguyên tác giả và frame, chỉ đổi chỗ K1 và K2.
 
