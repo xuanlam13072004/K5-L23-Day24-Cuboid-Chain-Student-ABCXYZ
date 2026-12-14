@@ -36,7 +36,33 @@ Script tự động nạp toàn bộ hàm có tiền tố `rule_*` và gán nhã
   - **Giới hạn phạm vi luật (`False Negative`):** `checks.py` hiện chưa có luật tự động cho lỗi ngược hướng đầu (`E1`), bỏ sót vật thể (`E5`), hay lệch tâm (`E7`), do đó vẫn bắt buộc kết hợp kiểm tra trực quan bằng camera/BEV và đánh giá chéo qua `scripts/script_eval.py` trên các snapshot tiền sửa lỗi (`r<round>_L<n>_T.csv` và `r<round>_L<n>_K1.csv`).
 
 ### 3.2. Đánh giá định lượng toàn chuỗi (`scripts/script_eval.py`)
-- Số đo `recall` và `precision` chính thức của `checks.py` sẽ được xuất qua `scripts/script_eval.py` sau khi nhóm tập hợp đầy đủ snapshot các phần việc (`L1`–`L4`) và nhật ký `audit_log_r1.csv`, `audit_log_r2.csv`.
+Số đo dưới đây chạy trên Vòng 1 với `Data-VF` tại `C:\Users\binhy\Downloads\Data-VF`, đo trên 8 snapshot tiền sửa (`r1_L1..L4_T.csv` và `r1_L1..L4_K1.csv`) đối chiếu `audit_log_r1.csv` và `schedule.csv`:
+
+| Chỉ số | Giá trị |
+| --- | --- |
+| Audit đo được (lượt 2 + lượt 3) | 30 |
+| Cờ do `checks.py` sinh ra | 146 |
+| Cờ khớp audit | 18 |
+| Recall | 0,600 |
+| Precision tối thiểu | 0,123 |
+| Audit nằm ngoài mẫu | `E5`: 61, `E3`: 6 |
+
+Theo mã lỗi:
+
+| Mã | Audit | Cờ | Khớp | Recall | Precision tối thiểu |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `E2` | 17 | 122 | 17 | 1,000 | 0,139 |
+| `E3` | 2 | 24 | 1 | 0,500 | 0,042 |
+| `E1` | 1 | 0 | 0 | 0,000 | — |
+| `E4` | 5 | 0 | 0 | 0,000 | — |
+| `E6` | 3 | 0 | 0 | 0,000 | — |
+| `E8` | 2 | 0 | 0 | 0,000 | — |
+
+Theo luật: `R_DAY` 122 cờ, 17 khớp (precision tối thiểu 0,139); `R_GROUND_CLIP` 10 cờ, 4 khớp (0,400); `R_SIZE` 24 cờ, 1 khớp (0,042).
+
+Nhận xét: `E2` là mã duy nhất đạt recall 1,0, tức `R_DAY` bắt đủ các ca đáy lệch đã ghi audit. Precision thấp vì nhiều cờ `R_DAY` là ca biên (lệch 0,30–0,55 m) chưa được người kiểm xác nhận. `E1`, `E4`, `E6`, `E8` có 11 mục trong audit nhưng script không sinh cờ nào, vì `checks.py` chưa có luật cho hướng đầu (`E1`), phân loại Car/Truck (`E4`) và chỉ bắt được một phần ca hộp ma (`E6`). `E5` (61 mục) không thể đo bằng script vì là lỗi thiếu hộp, không có ID để so.
+
+Chưa có số đo Vòng 2 vì `audit_log_r2.csv` và các snapshot `r2_*` chưa tồn tại.
 
 ## 4. Hướng cải thiện `checks.py`
 1. **Tránh trùng lặp cờ `E2` giữa `R_DAY` và `R_GROUND_CLIP`:** Hiện tại khi một hộp cắm sâu xuống nền `(ground - bottom) > 0.3 m`, cả `rule_day` (`abs(bottom - ground) > 0.3`) và `rule_ground_clip` đều cùng phát cờ `E2` cho một cuboid; nên tách rõ `rule_day` chỉ bắt hộp lơ lửng `(bottom - ground) > 0.3` để tránh đếm trùng cờ.

@@ -1,26 +1,33 @@
 # TEAM · Day 24
 
-- Mã nhóm: Điền theo Coach.
+- Mã nhóm: `ABCXYZ`.
 - Lớp: L2B
 - Bí danh A, B, C, D. Cả nhóm thống nhất người tương ứng trước khi tạo lịch chính thức.
 
+| Bí danh | Tên người | MSSV |
+| --- | --- | --- |
+| A | Nguyễn Xuân Lam | 2A202604051 |
+| B | Nguyễn Bình Anh | 2A202604063 |
+| C | Lê Quang Vinh | 2A202604059 |
+| D | Nguyễn Tuấn Minh | 2A202603349 |
+
 ## Lịch chuyền hai vòng
 
-| Phần việc | T và máy giữ task | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | Người kiểm QC5 |
-| --- | --- | --- | --- | --- | --- | --- |
-| L1 | A | B | C | C | B | D |
-| L2 | B | C | D | D | C | A |
-| L3 | C | D | A | A | D | B |
-| L4 | D | A | B | B | A | C |
+| Phần việc | T và máy giữ task | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | Người kiểm QC5 | Tên người (T, K1, K2 r1, K2 r2) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| L1 | A | B | C | C | B | D | Nguyễn Xuân Lam, Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Bình Anh |
+| L2 | B | C | D | D | C | A | Nguyễn Bình Anh, Lê Quang Vinh, Nguyễn Tuấn Minh, Lê Quang Vinh |
+| L3 | C | D | A | A | D | B | Lê Quang Vinh, Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Tuấn Minh |
+| L4 | D | A | B | B | A | C | Nguyễn Tuấn Minh, Nguyễn Xuân Lam, Nguyễn Bình Anh, Nguyễn Xuân Lam |
 
 Mỗi phần việc có 6 frame trong [lịch vòng 1](schedule.csv) và dùng lại các frame đó trong [lịch vòng 2](schedule_r2.csv). Nguồn danh sách và SHA256 được ghi trong [session.md](session.md). Người kiểm sang máy tác giả ở lượt của mình. Tại QC5, người kiểm của mỗi phần việc là thành viên chưa gán hay kiểm phần việc đó trong hai vòng.
 
-| Người | Vòng 1 theo thứ tự T → K1 → K2 | Vòng 2 theo thứ tự T → K1 → K2 |
-| --- | --- | --- |
-| A | L1 → L4 → L3 | L1 → L3 → L4 |
-| B | L2 → L1 → L4 | L2 → L4 → L1 |
-| C | L3 → L2 → L1 | L3 → L1 → L2 |
-| D | L4 → L3 → L2 | L4 → L2 → L3 |
+| Người | Tên người | Vòng 1 theo thứ tự T → K1 → K2 | Vòng 2 theo thứ tự T → K1 → K2 |
+| --- | --- | --- | --- |
+| A | Nguyễn Xuân Lam | L1 → L4 → L3 | L1 → L3 → L4 |
+| B | Nguyễn Bình Anh | L2 → L1 → L4 | L2 → L4 → L1 |
+| C | Lê Quang Vinh | L3 → L2 → L1 | L3 → L1 → L2 |
+| D | Nguyễn Tuấn Minh | L4 → L3 → L2 | L4 → L2 → L3 |
 
 ## Trách nhiệm và đầu ra
 
