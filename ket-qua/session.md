@@ -42,31 +42,32 @@ Vòng 2 giữ nguyên tác giả và frame, đổi chỗ K1 và K2. Các mã fra
 | Đầu việc | Vai | Frame | Tệp nguồn | Tệp sẽ xuất | Task CVAT |
 | --- | --- | --- | --- | --- | --- |
 | L4 · Vòng 1 | K2 (B kiểm chốt sau A và K1) | s04f15 s04f16 s04f17 s04f18 s04f19 s04f20 | `r1_L4_K1.csv` | `r1_L4_K2.csv` | **#65 — xong** |
-| L2 · Vòng 2 | T (B là tác giả, giữ nguyên frame) | s02f15 s02f16 s02f17 s02f18 s02f19 s02f20 | `r1_L2_K2.csv` | `r2_L2_T.csv` | chưa có (cần tạo) |
+| L2 · Vòng 2 | T (B là tác giả, giữ nguyên frame) | s02f15 s02f16 s02f17 s02f18 s02f19 s02f20 | `r1_L2_K2.csv` | `r2_L2_T.csv` | **#3 — xong** |
 
-Trạng thái dữ liệu (cập nhật ngày 13/12, sau khi pull `1065c86`):
+Trạng thái dữ liệu (cập nhật ngày 14/12, sau khi chốt `r1_L2_K2.csv`):
 
 | Hạng mục | Trạng thái |
 | --- | --- |
 | `r1_L4_K1.csv` (68 hộp) | **đã có** trên `origin/main` (commit `28b5e97`) |
 | `r1_L4_K2.csv` (119 hộp) | **đã có** trên `origin/main` (commit `28b5e97`) |
 | `r1_L3_K2.csv` (135 hộp) | **đã có** trên `origin/main` (commit `1065c86`) |
-| `audit_log_r1.csv` | **đã có 97 dòng**: L1 lượt 2 (B, 26 dòng), L3 lượt 3 (A, 8 dòng), L4 lượt 2 (A, 6 dòng), L4 lượt 3 (B, 57 dòng). Chưa có dòng nào của L2. |
-| `r1_L1_K2.csv` | **thiếu** — người kiểm K2 vòng 1 của L1 là **C** |
-| `r1_L2_K2.csv` | **thiếu** — người kiểm K2 vòng 1 của L2 là **D**; hiện có `r1_L2_T.csv` và `r1_L2_K1.csv` (104 hộp, trùng byte nhau) |
+| `audit_log_r1.csv` | **đã có 128 dòng**: L1 lượt 2 (B, 26 dòng), L3 lượt 3 (A, 8 dòng), L4 lượt 2 (A, 6 dòng), L4 lượt 3 (B, 57 dòng), L2 lượt 3 (31 dòng, thêm ngày 14/12). |
+| `r1_L1_K2.csv` | **đã có** (79 hộp) — người kiểm K2 vòng 1 của L1 là **C** |
+| `r1_L2_K2.csv` | **đã có** (105 hộp, 6 frame `s02f15`–`s02f20`) — người kiểm K2 vòng 1 của L2 là **D**, B hỗ trợ kiểm chốt thay. Bản D đẩy trước (`b280287`) nhầm frame L4, trùng byte `r1_L4_T.csv`, đã được ghi đè. |
+| `r2_L2_T.csv` | **đã có** (105 hộp) — xuất cùng task #3, trùng nội dung với `r1_L2_K2.csv` |
 | `r1_L3_K1.csv` | có tệp nhưng **trùng byte** với `r1_L3_T.csv`, chưa chứng minh được lượt K1 thật của L3 |
 | `r1_L4.csv` | đã xóa ngày 13/12 vì là bản trùng byte của `r1_L4_T.csv` và ngoài danh sách 28 tệp của `labkit` |
 | `guideline_v1.md`, `checks.py` | đã có trong repo sau khi pull |
 
-> Hai tệp duy nhất còn thiếu để khép Vòng 1 là `r1_L1_K2.csv` (C) và `r1_L2_K2.csv` (D).
+> Vòng 1 đã đủ 12/12 snapshot: `python -m labkit --checkpoint round-1` PASS ngày 14/12.
 
-### Trạng thái hồ sơ theo `labkit` (cập nhật 13/12)
+### Trạng thái hồ sơ theo `labkit` (cập nhật 14/12)
 
 Chạy `python -m labkit --checkpoint round-1|qc|submit` trên bản `main` hiện tại:
 
 | Mốc | Kết quả | Còn thiếu |
 | --- | --- | --- |
-| `round-1` | chưa đạt | `snapshots/r1_L1_K2.csv` (C), `snapshots/r1_L2_K2.csv` (D) |
+| `round-1` | **PASS ngày 14/12** | — |
 | `qc` | chưa đạt | 12 snapshot `r2_L1..L4_{T,K1,K2}.csv`, `audit_log_r2.csv`, `qc5.csv`, `qc5-frames.csv` |
 | `submit` | chưa đạt | các mục của `qc` cộng `present.pdf` và các báo cáo cuối |
 
