@@ -54,7 +54,7 @@ Trạng thái dữ liệu (cập nhật ngày 14/12, sau khi chốt `r1_L2_K2.cs
 | `audit_log_r1.csv` | **đã có 128 dòng**: L1 lượt 2 (B, 26 dòng), L3 lượt 3 (A, 8 dòng), L4 lượt 2 (A, 6 dòng), L4 lượt 3 (B, 57 dòng), L2 lượt 3 (31 dòng, thêm ngày 14/12). |
 | `r1_L1_K2.csv` | **đã có** (79 hộp) — người kiểm K2 vòng 1 của L1 là **C** |
 | `r1_L2_K2.csv` | **đã có** (105 hộp, 6 frame `s02f15`–`s02f20`) — người kiểm K2 vòng 1 của L2 là **D**, B hỗ trợ kiểm chốt thay. Bản D đẩy trước (`b280287`) nhầm frame L4, trùng byte `r1_L4_T.csv`, đã được ghi đè. |
-| `r2_L2_T.csv` | **đã có** (105 hộp) — xuất cùng task #3, trùng nội dung với `r1_L2_K2.csv` |
+| `r2_L2_T.csv` | **đã có** (105 hộp) — xuất từ task #3 rồi tinh chỉnh ngoài CVAT ngày 15/12: hạ đáy 8 hộp `R_DAY` chạm mặt đất LiDAR (giữ `h`), còn **2 cờ** (`s02f19 / 191`: `R_DAY` + `R_GROUND_CLIP`, giữ nguyên vì mặt đất ước lượng `+1,828 m` bất thường). Đạt mục tiêu ≤ 8 cờ. |
 | `r1_L3_K1.csv` | có tệp nhưng **trùng byte** với `r1_L3_T.csv`, chưa chứng minh được lượt K1 thật của L3 |
 | `r1_L4.csv` | đã xóa ngày 13/12 vì là bản trùng byte của `r1_L4_T.csv` và ngoài danh sách 28 tệp của `labkit` |
 | `guideline_v1.md`, `checks.py` | đã có trong repo sau khi pull |
